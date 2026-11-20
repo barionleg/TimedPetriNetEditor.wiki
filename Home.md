@@ -1,1 +1,1 @@
-Welcome to the TimedPetriNetEditor wiki!
+[Welcome to the TimedPetriNetEditor wiki!](https://github.com/barionleg/TimedPetriNetEditor/wiki/Home/)
