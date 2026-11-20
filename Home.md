@@ -15,3 +15,15 @@ https://aibolem.github.io/morse/i18n/алгорифм_Маркова_и_сеть
 
 <img width="933" height="434" alt="image" src="https://github.com/user-attachments/assets/ffe930d1-a204-4728-a8e0-39e9507e0eb1" />
 
+
+https://ru.wikipedia.org/wiki/Сеть_Петри
+
+
+<img width="355" height="171" alt="image" src="https://github.com/user-attachments/assets/4967db30-3d25-4840-8d98-833d22896df9" />
+
+
+[Morse](https://github.com/aibolem/morse/wiki) material:
+
+
+https://news.ycombinator.com/item?id=25601821
+
