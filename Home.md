@@ -6,6 +6,8 @@ https://barionleg.github.io/TimedPetriNetEditor/index.html
 
 https://github.com/barionleg/emscripten/wiki
 
+___
+
 https://lecrapouille.github.io/TimedPetriNetEditor/TimedPetriNetEditor.html
 
 <img width="959" height="440" alt="image" src="https://github.com/user-attachments/assets/213ebd89-bdcc-4135-ba84-5b1f1f9f12a1" />
@@ -33,3 +35,7 @@ https://ru.wikipedia.org/wiki/Сеть_Петри
 
 https://news.ycombinator.com/item?id=25601821
 
+
+___
+
+simple test [file test_20261121_0220.json ](https://github.com/barionleg/TimedPetriNetEditor/blob/master/test_20261121_0220.json)
