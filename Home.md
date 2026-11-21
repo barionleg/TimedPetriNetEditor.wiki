@@ -1,5 +1,11 @@
 [Welcome to the TimedPetriNetEditor wiki!](https://github.com/barionleg/TimedPetriNetEditor/wiki/Home/)
 
+https://barionleg.github.io/TimedPetriNetEditor/index.html
+
+( to fix error [emscripten_set_main_loop_timing](https://www.google.com/search?q=emscripten_set_main_loop_timing&sourceid=chrome&ie=UTF-8&udm=14) see 
+
+https://github.com/barionleg/emscripten/wiki
+
 https://lecrapouille.github.io/TimedPetriNetEditor/TimedPetriNetEditor.html
 
 <img width="959" height="440" alt="image" src="https://github.com/user-attachments/assets/213ebd89-bdcc-4135-ba84-5b1f1f9f12a1" />
