@@ -2,9 +2,21 @@
 
 https://barionleg.github.io/TimedPetriNetEditor/index.html
 
+<img width="956" height="440" alt="image" src="https://github.com/user-attachments/assets/8e0c6b1d-c84a-4edf-bc59-ebd7d05935f0" />
+
+
 ( to fix error [emscripten_set_main_loop_timing](https://www.google.com/search?q=emscripten_set_main_loop_timing&sourceid=chrome&ie=UTF-8&udm=14) see 
 
 https://github.com/barionleg/emscripten/wiki
+
+# error bellow  here (https://barionleg.github.io/TimedPetriNetEditor/)
+
+<img width="354" height="288" alt="image" src="https://github.com/user-attachments/assets/05288893-875c-4850-a9a5-c3e1914ec2a6" />
+
+changet to:
+
+<img width="341" height="58" alt="image" src="https://github.com/user-attachments/assets/106c411a-c751-439b-ab14-a4e2af7c2959" />
+
 
 ___
 
@@ -39,3 +51,5 @@ https://news.ycombinator.com/item?id=25601821
 ___
 
 simple test [file test_20261121_0220.json ](https://github.com/barionleg/TimedPetriNetEditor/blob/master/test_20261121_0220.json)
+
+
